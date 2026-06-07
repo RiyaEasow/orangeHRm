@@ -1,0 +1,6 @@
+{
+    "username": "Admin",
+    "password": "admin123", 
+    "expected_Title" :"OrangeHRM",
+    "timeout":5000
+}
